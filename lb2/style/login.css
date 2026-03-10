@@ -1,0 +1,77 @@
+body{
+    width: 1440px;
+    height: 1080px;
+}
+.content{
+    display: inline-block;
+    margin-top: 80px;
+}
+
+.content__title{
+    font: normal 700 140px/180px  "Golos Text", medium;  
+    letter-spacing: -1.5px;
+    margin: 0;
+}
+
+.content__image{
+    width: 462;
+    height: 501;
+    top: 289px;
+    left: 269px;
+}
+
+.authorization{
+    display: inline-block;
+    margin: 415px 259px 414px 107px;
+    vertical-align: top;
+}
+
+.email{
+   display: block; 
+   width: 343px;
+   height: 88px;
+}
+
+.text{
+    font: normal 400 15px/18px "Golos Text", medium;
+    letter-spacing: -0.15px;
+    margin: 0;
+}
+
+.authorization__field{
+    box-sizing: border-box;
+    width: 343px;
+    height: 44px;
+    justify-content: space-between;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #F2F3F5;
+}
+
+.email__description{
+    font: normal 400 13px/16px "Golos Text", Regular;
+    letter-spacing: -0.08px;
+    margin: 0;
+    color: #808080;
+}
+
+.password{
+    display: block;
+    margin-top: 16px;
+    width: 343px;
+    height: 67px;
+}
+.authorization__button{
+    text-decoration: none;
+    margin-top: 32px;
+    color: white;
+    display: block;
+    width: 343px;
+    height: 48px;
+    padding: 14.5px 125px 14.5px;
+    border-radius: 10px;
+    background: #222222;
+    font: normal 500 16px/1 "Golos Text", sans-serif;
+    box-sizing: border-box;
+}

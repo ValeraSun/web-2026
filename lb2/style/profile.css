@@ -1,0 +1,57 @@
+body{
+    width: 1440px;
+    height: 1080px;
+}
+
+.sidebar{
+    display: inline-block;
+    width: 72px;
+    height: 1080px;
+    border-right: 1px solid #2222220D;
+    padding-bottom: 40px;
+    padding: 40px  16px 0;
+    box-sizing: border-box;
+    vertical-align: top;
+}
+
+.content{
+    display: inline-block;
+    width: 980px;
+    margin-left: 163px;
+}
+
+.content__icon{
+    margin-left: 424.5px;
+}
+
+.content__name{
+    font: normal 500 32px/32px "Golos Text", Medium;
+    letter-spacing: -0.25px;
+    text-align: center;
+    margin-left: 305.5px;
+    width: 361px;
+}
+
+.content__description{
+    font: normal 400 15px/18px "Golos Text", Regular;
+    letter-spacing: -0.15px;
+    text-align: center;
+    margin-left: 305.5px;
+    width: 361px;
+}
+
+.content__count-posts{
+    font-size: 0;
+    margin-left: 435.5px;
+    display: block;
+}
+
+.post-container{
+    display: block;
+    margin-top: 42px;
+}
+
+.post-container__image{
+    display: inline-block;
+    vertical-align: top;
+}
